@@ -1,0 +1,12 @@
+name: APK
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: unzip -oq '*.zip' && bash ThePaperEclipse/tools/build_apk.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
