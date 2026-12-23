@@ -1,0 +1,14 @@
+Paper Eclipse (خسوف الورق)
+Copyright (c) 2026 MOCKA. All rights reserved.
+جميع الحقوق محفوظة لاستوديو MOCKA.
+
+No permission is granted to copy, modify, redistribute, or sell this game,
+its source code, story, text, artwork, name, or logo without prior written
+permission from MOCKA.
+لا يُسمح بنسخ هذه اللعبة أو تعديلها أو إعادة توزيعها أو بيعها، ولا استعمال
+كودها أو قصتها أو نصوصها أو رسومها أو اسمها أو شعارها، دون إذن مكتوب من MOCKA.
+
+Third-party components keep their own licenses, including the Godot Engine
+(MIT License) and the fonts in assets/fonts (SIL Open Font License).
+المكونات الخارجية، ومنها محرك Godot (رخصة MIT) والخطوط في assets/fonts
+(رخصة OFL)، تبقى خاضعة لتراخيصها.
