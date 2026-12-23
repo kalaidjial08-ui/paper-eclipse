@@ -10,3 +10,5 @@ jobs:
       - run: unzip -oq '*.zip' && bash ThePaperEclipse/tools/build_apk.sh
         env:
           GH_TOKEN: ${{ github.token }}
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
